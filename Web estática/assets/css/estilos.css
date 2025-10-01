@@ -1,0 +1,15 @@
+@font-face {
+    font-family: 'Pixel';
+    src: url(../fonts/Pixelmax-Regular.otf);
+    font-weight: normal;
+    font-style: normal;
+}
+
+h1 {
+    font-family: 'Pixel';
+    color: white;
+}
+
+#main {
+    background-image: url(../img/Fondo.webp);
+}

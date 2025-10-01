@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="./assets/css/estilos.css">
+</head>
+
+<body>
+
+    <body class="d-flex flex-column min-vh-100">
+
+        <!-- HEADER -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand fw-bold" href="index.html">🎮 Indies Forever</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="events.html">Eventos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contacto</a></li>
+                        <li class="nav-item"><a class="nav-link" href="login.html">Registro</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <div class="container-fluid flex-grow-1">
+            <div class="row">
+
+                <!-- SIDEBAR -->
+                <aside class="col-12 col-md-2 bg-secondary p-3 d-flex flex-column">
+                    <h5 class="text-white mb-3">Navegación</h5>
+                    <a href="index.html" class="btn btn-outline-light mb-2 w-100">🏠 Inicio</a>
+                    <a href="events.html" class="btn btn-light mb-2 w-100">📅 Eventos</a>
+                    <a href="contact.html" class="btn btn-outline-light mb-2 w-100">✉️ Contacto</a>
+                    <a href="login.html" class="btn btn-outline-light w-100">📝 Registro</a>
+                </aside>
+
+                <!-- MAIN -->
+                <main class="col-12 col-md-10 p-4" id="main">
+
+                    <div class="container py-5 flex-grow-1">
+                        <h1 class="text-center mb-5">📅 Eventos Especiales</h1>
+                        <div class="p-3 mb-4 bg-dark bg-opacity-25 text-white rounded shadow">
+                            <p>En esta página encontraras los próximos eventos que tengan que ver con los juegos indies
+                                mencionados, así como sorteos o reuniones. Se requiere estar registrado para participar
+                                en estos eventos</p>
+                        </div>
+                        <div class="row g-4">
+
+                            <div class="col-lg-3 col-md-6">
+                                <div class="card h-100 shadow">
+                                    <img src="assets/img/Inscryption.jpg" class="card-img-top"
+                                        alt="Descuentos en Inscryption">
+                                    <div class="card-body">
+                                        <h5 class="card-title">🔥 Descuentos en Inscryption</h5>
+                                        <p class="card-text">Consigue este oscuro roguelike con un <strong>50% de
+                                                descuento</strong> hasta fin de mes.</p>
+                                        <a href="./NoSe.html" class="btn btn-danger">Ver oferta</a>
+                                    </div>
+                                    <div class="card-footer text-muted">Disponible hasta 31/10/2025</div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6">
+                                <div class="card h-100 shadow">
+                                    <img src="./assets/img/CloverPit.webp" class="card-img-top"
+                                        alt="Clover pit sorteo">
+                                    <div class="card-body">
+                                        <h5 class="card-title">🎁 Sorteo Clover Pit</h5>
+                                        <p class="card-text">Participa en nuestro sorteo y llevate gratis el nuevo rougelike  que lo está petando en steam</p>
+                                        <a href="./NoSe.html" class="btn btn-success">Participar</a>
+                                    </div>
+                                    <div class="card-footer text-muted">Finaliza: 15/11/2025</div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6">
+                                <div class="card h-100 shadow">
+                                    <img src="./assets/img/undertalereunion.webp" class="card-img-top" alt="Reunión de undertale">
+                                    <div class="card-body">
+                                        <h5 class="card-title">👥 Reunión de fans</h5>
+                                        <p class="card-text">Encuentro en Madrid para celebrar el 10º aniversario de este juegazo de Toby Fox</p>
+                                        <a href="./NoSe.html" class="btn btn-primary">Más Información</a>
+                                    </div>
+                                    <div class="card-footer text-muted">20/12/2025</div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6">
+                                <div class="card h-100 shadow">
+                                    <img src="./assets/img/Ultrakill.jpg" class="card-img-top" alt="Noche retro">
+                                    <div class="card-body">
+                                        <h5 class="card-title">🕹️ Testeo de Ultrakill</h5>
+                                        <p class="card-text">Ayuda a los desarrolladores a encontrar errores en la nueva actualización de ultrakill y de paso prueba la actualización antes de su salida oficial!</p>
+                                        <a href="./NoSe.html" class="btn btn-warning">Más información</a>
+                                    </div>
+                                    <div class="card-footer text-muted">10/01/2026</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="bg-dark text-white text-center py-3 mt-auto">
+            © 2025 Indies Forever - Todos los derechos reservados
+        </footer>
+    </body>
+
+</body>
+
+</html>
